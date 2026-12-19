@@ -1,0 +1,11 @@
+[
+  {
+    "transaction_id": 1,
+    "transaction_type": "Income",
+    "amount": 500.0,
+    "category": "food",
+    "date": "2026-12-17",
+    "description": "momo eating",
+    "payment_mode": "UPI"
+  }
+]

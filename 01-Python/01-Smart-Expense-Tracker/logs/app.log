@@ -1,0 +1,3 @@
+2026-12-20 00:52:30,863 | INFO     | src.storage | Loaded 0 transactions.
+2026-12-20 00:54:06,577 | INFO     | src.storage | Saved 1 transactions.
+2026-12-20 00:54:06,577 | INFO     | src.tracker | Added transaction 1.
